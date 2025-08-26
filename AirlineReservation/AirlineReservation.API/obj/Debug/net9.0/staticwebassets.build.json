@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "Q6v9y02LD772goBZyaF8FYPksR0KVdxdcMol8K4ggFc=",
+  "Source": "AirlineReservation.API",
+  "BasePath": "_content/AirlineReservation.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

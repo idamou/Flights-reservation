@@ -1,0 +1,45 @@
+/home/ubuntu/AirlineReservation/AirlineReservation.Application/bin/Debug/net9.0/AirlineReservation.Application.deps.json
+/home/ubuntu/AirlineReservation/AirlineReservation.Application/bin/Debug/net9.0/AirlineReservation.Application.dll
+/home/ubuntu/AirlineReservation/AirlineReservation.Application/bin/Debug/net9.0/AirlineReservation.Application.pdb
+/home/ubuntu/AirlineReservation/AirlineReservation.Application/bin/Debug/net9.0/AirlineReservation.Domain.dll
+/home/ubuntu/AirlineReservation/AirlineReservation.Application/bin/Debug/net9.0/AirlineReservation.Domain.pdb
+/home/ubuntu/AirlineReservation/AirlineReservation.Application/obj/Debug/net9.0/AirlineReservation.Application.csproj.AssemblyReference.cache
+/home/ubuntu/AirlineReservation/AirlineReservation.Application/obj/Debug/net9.0/AirlineReservation.Application.GeneratedMSBuildEditorConfig.editorconfig
+/home/ubuntu/AirlineReservation/AirlineReservation.Application/obj/Debug/net9.0/AirlineReservation.Application.AssemblyInfoInputs.cache
+/home/ubuntu/AirlineReservation/AirlineReservation.Application/obj/Debug/net9.0/AirlineReservation.Application.AssemblyInfo.cs
+/home/ubuntu/AirlineReservation/AirlineReservation.Application/obj/Debug/net9.0/AirlineReservation.Application.csproj.CoreCompileInputs.cache
+/home/ubuntu/AirlineReservation/AirlineReservation.Application/obj/Debug/net9.0/AirlineR.DA95A706.Up2Date
+/home/ubuntu/AirlineReservation/AirlineReservation.Application/obj/Debug/net9.0/AirlineReservation.Application.dll
+/home/ubuntu/AirlineReservation/AirlineReservation.Application/obj/Debug/net9.0/refint/AirlineReservation.Application.dll
+/home/ubuntu/AirlineReservation/AirlineReservation.Application/obj/Debug/net9.0/AirlineReservation.Application.pdb
+/home/ubuntu/AirlineReservation/AirlineReservation.Application/obj/Debug/net9.0/ref/AirlineReservation.Application.dll
+C:\Users\othma\Downloads\Nouveau dossier\airline-reservation-complete\AirlineReservation\AirlineReservation.Application\bin\Debug\net9.0\AirlineReservation.Application.deps.json
+C:\Users\othma\Downloads\Nouveau dossier\airline-reservation-complete\AirlineReservation\AirlineReservation.Application\bin\Debug\net9.0\AirlineReservation.Application.dll
+C:\Users\othma\Downloads\Nouveau dossier\airline-reservation-complete\AirlineReservation\AirlineReservation.Application\bin\Debug\net9.0\AirlineReservation.Application.pdb
+C:\Users\othma\Downloads\Nouveau dossier\airline-reservation-complete\AirlineReservation\AirlineReservation.Application\bin\Debug\net9.0\AirlineReservation.Domain.dll
+C:\Users\othma\Downloads\Nouveau dossier\airline-reservation-complete\AirlineReservation\AirlineReservation.Application\bin\Debug\net9.0\AirlineReservation.Domain.pdb
+C:\Users\othma\Downloads\Nouveau dossier\airline-reservation-complete\AirlineReservation\AirlineReservation.Application\obj\Debug\net9.0\AirlineReservation.Application.csproj.AssemblyReference.cache
+C:\Users\othma\Downloads\Nouveau dossier\airline-reservation-complete\AirlineReservation\AirlineReservation.Application\obj\Debug\net9.0\AirlineReservation.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\othma\Downloads\Nouveau dossier\airline-reservation-complete\AirlineReservation\AirlineReservation.Application\obj\Debug\net9.0\AirlineReservation.Application.AssemblyInfoInputs.cache
+C:\Users\othma\Downloads\Nouveau dossier\airline-reservation-complete\AirlineReservation\AirlineReservation.Application\obj\Debug\net9.0\AirlineReservation.Application.AssemblyInfo.cs
+C:\Users\othma\Downloads\Nouveau dossier\airline-reservation-complete\AirlineReservation\AirlineReservation.Application\obj\Debug\net9.0\AirlineReservation.Application.csproj.CoreCompileInputs.cache
+C:\Users\othma\Downloads\Nouveau dossier\airline-reservation-complete\AirlineReservation\AirlineReservation.Application\obj\Debug\net9.0\AirlineR.DA95A706.Up2Date
+C:\Users\othma\Downloads\Nouveau dossier\airline-reservation-complete\AirlineReservation\AirlineReservation.Application\obj\Debug\net9.0\AirlineReservation.Application.dll
+C:\Users\othma\Downloads\Nouveau dossier\airline-reservation-complete\AirlineReservation\AirlineReservation.Application\obj\Debug\net9.0\refint\AirlineReservation.Application.dll
+C:\Users\othma\Downloads\Nouveau dossier\airline-reservation-complete\AirlineReservation\AirlineReservation.Application\obj\Debug\net9.0\AirlineReservation.Application.pdb
+C:\Users\othma\Downloads\Nouveau dossier\airline-reservation-complete\AirlineReservation\AirlineReservation.Application\obj\Debug\net9.0\ref\AirlineReservation.Application.dll
+C:\Users\othma\source\repos\Flights\Flights-reservation\AirlineReservation\AirlineReservation.Application\bin\Debug\net9.0\AirlineReservation.Application.deps.json
+C:\Users\othma\source\repos\Flights\Flights-reservation\AirlineReservation\AirlineReservation.Application\bin\Debug\net9.0\AirlineReservation.Application.dll
+C:\Users\othma\source\repos\Flights\Flights-reservation\AirlineReservation\AirlineReservation.Application\bin\Debug\net9.0\AirlineReservation.Application.pdb
+C:\Users\othma\source\repos\Flights\Flights-reservation\AirlineReservation\AirlineReservation.Application\bin\Debug\net9.0\AirlineReservation.Domain.dll
+C:\Users\othma\source\repos\Flights\Flights-reservation\AirlineReservation\AirlineReservation.Application\bin\Debug\net9.0\AirlineReservation.Domain.pdb
+C:\Users\othma\source\repos\Flights\Flights-reservation\AirlineReservation\AirlineReservation.Application\obj\Debug\net9.0\AirlineReservation.Application.csproj.AssemblyReference.cache
+C:\Users\othma\source\repos\Flights\Flights-reservation\AirlineReservation\AirlineReservation.Application\obj\Debug\net9.0\AirlineReservation.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\othma\source\repos\Flights\Flights-reservation\AirlineReservation\AirlineReservation.Application\obj\Debug\net9.0\AirlineReservation.Application.AssemblyInfoInputs.cache
+C:\Users\othma\source\repos\Flights\Flights-reservation\AirlineReservation\AirlineReservation.Application\obj\Debug\net9.0\AirlineReservation.Application.AssemblyInfo.cs
+C:\Users\othma\source\repos\Flights\Flights-reservation\AirlineReservation\AirlineReservation.Application\obj\Debug\net9.0\AirlineReservation.Application.csproj.CoreCompileInputs.cache
+C:\Users\othma\source\repos\Flights\Flights-reservation\AirlineReservation\AirlineReservation.Application\obj\Debug\net9.0\AirlineR.DA95A706.Up2Date
+C:\Users\othma\source\repos\Flights\Flights-reservation\AirlineReservation\AirlineReservation.Application\obj\Debug\net9.0\AirlineReservation.Application.dll
+C:\Users\othma\source\repos\Flights\Flights-reservation\AirlineReservation\AirlineReservation.Application\obj\Debug\net9.0\refint\AirlineReservation.Application.dll
+C:\Users\othma\source\repos\Flights\Flights-reservation\AirlineReservation\AirlineReservation.Application\obj\Debug\net9.0\AirlineReservation.Application.pdb
+C:\Users\othma\source\repos\Flights\Flights-reservation\AirlineReservation\AirlineReservation.Application\obj\Debug\net9.0\ref\AirlineReservation.Application.dll

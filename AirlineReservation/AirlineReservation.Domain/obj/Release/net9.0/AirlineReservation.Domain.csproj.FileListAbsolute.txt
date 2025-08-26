@@ -1,0 +1,11 @@
+/home/ubuntu/AirlineReservation/AirlineReservation.Domain/bin/Release/net9.0/AirlineReservation.Domain.deps.json
+/home/ubuntu/AirlineReservation/AirlineReservation.Domain/bin/Release/net9.0/AirlineReservation.Domain.dll
+/home/ubuntu/AirlineReservation/AirlineReservation.Domain/bin/Release/net9.0/AirlineReservation.Domain.pdb
+/home/ubuntu/AirlineReservation/AirlineReservation.Domain/obj/Release/net9.0/AirlineReservation.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/ubuntu/AirlineReservation/AirlineReservation.Domain/obj/Release/net9.0/AirlineReservation.Domain.AssemblyInfoInputs.cache
+/home/ubuntu/AirlineReservation/AirlineReservation.Domain/obj/Release/net9.0/AirlineReservation.Domain.AssemblyInfo.cs
+/home/ubuntu/AirlineReservation/AirlineReservation.Domain/obj/Release/net9.0/AirlineReservation.Domain.csproj.CoreCompileInputs.cache
+/home/ubuntu/AirlineReservation/AirlineReservation.Domain/obj/Release/net9.0/AirlineReservation.Domain.dll
+/home/ubuntu/AirlineReservation/AirlineReservation.Domain/obj/Release/net9.0/refint/AirlineReservation.Domain.dll
+/home/ubuntu/AirlineReservation/AirlineReservation.Domain/obj/Release/net9.0/AirlineReservation.Domain.pdb
+/home/ubuntu/AirlineReservation/AirlineReservation.Domain/obj/Release/net9.0/ref/AirlineReservation.Domain.dll

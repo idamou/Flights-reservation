@@ -1,0 +1,68 @@
+version: '3.8'
+
+services:
+  # Base de données SQL Server
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: airline-reservation-db
+    environment:
+      - ACCEPT_EULA=Y
+      - SA_PASSWORD=YourStrong@Password123
+      - MSSQL_PID=Express
+    ports:
+      - "1433:1433"
+    volumes:
+      - sqlserver_data:/var/opt/mssql
+    networks:
+      - airline-network
+    healthcheck:
+      test: ["CMD-SHELL", "/opt/mssql-tools/bin/sqlcmd -S localhost -U sa -P YourStrong@Password123 -Q 'SELECT 1'"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+
+  # API .NET
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: airline-reservation-api
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_URLS=http://+:8080
+      - ConnectionStrings__DefaultConnection=Server=sqlserver,1433;Database=AirlineReservationDb;User Id=sa;Password=YourStrong@Password123;TrustServerCertificate=true;MultipleActiveResultSets=true
+    ports:
+      - "5000:8080"
+    depends_on:
+      sqlserver:
+        condition: service_healthy
+    networks:
+      - airline-network
+    restart: unless-stopped
+
+  # Frontend React (optionnel - pour le développement)
+  frontend:
+    build:
+      context: ../airline-reservation-frontend
+      dockerfile: Dockerfile
+    container_name: airline-reservation-frontend
+    ports:
+      - "3000:3000"
+    environment:
+      - REACT_APP_API_URL=http://localhost:5000/api
+    depends_on:
+      - api
+    networks:
+      - airline-network
+    profiles:
+      - frontend
+
+volumes:
+  sqlserver_data:
+    driver: local
+
+networks:
+  airline-network:
+    driver: bridge
+
